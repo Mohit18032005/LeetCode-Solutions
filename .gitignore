@@ -1,0 +1,25 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# C++
+*.o
+*.out
+*.exe
+*.dSYM/
+
+# Java
+*.class
+*.jar
+
+# JavaScript / TypeScript
+node_modules/
+dist/
